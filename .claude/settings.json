@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Search",
+      "Read",
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(tree:*)",
+      "Bash(grep:*)",
+      "Bash(cat:*)"
+    ],
+    "deny": [
+      "Read(.env*)",
+      "Read(secrets/**)",
+      "Read(**/secret.txt)",
+      "Read(**/*.secret)",
+      "Read(**/*.key)",
+      "Read(**/*.pem)",
+      "Read(**/.aws/credentials)",
+      "Read(**/.ssh/id_*)",
+      "Read(**/.npmrc)",
+      "Read(~/**)"
+    ]
+  }
+}

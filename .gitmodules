@@ -1,0 +1,12 @@
+[submodule "projects/examples/example-claude-submodule"]
+	path = projects/examples/example-claude-submodule
+	url = git@github.com:ianwsperber/example-claude-submodule.git
+	ignore = all
+[submodule "projects/examples/example-claude-submodule-backend"]
+	path = projects/examples/example-claude-submodule-backend
+	url = git@github.com:ianwsperber/example-claude-submodule-backend.git
+	ignore = all
+[submodule "projects/examples/example-claude-submodule-frontend"]
+	path = projects/examples/example-claude-submodule-frontend
+	url = git@github.com:ianwsperber/example-claude-submodule-frontend.git
+	ignore = all

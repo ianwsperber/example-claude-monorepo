@@ -1,0 +1,20 @@
+# Claude
+**/settings.local.json
+
+# Visual Studio cache directory
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Environment and secrets
+.env
+.env.*
+secret.txt
+*.secret
+
+# OS files
+.DS_Store
+Thumbs.db
