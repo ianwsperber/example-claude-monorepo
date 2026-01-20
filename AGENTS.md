@@ -7,8 +7,11 @@ Our monorepo follows the below directory structure.
 ```
 .claude/
 .thoughts/                             # Repo-level folder for interactions with AI coding agents
-├── Completed/                         # Completed tasks
-└── Reference/                         # Reference documents to onboard developers and AI agents
+├── TECH-1/                            # Individual task (ticket ID)
+│   ├── PRD.md                         # Product requirements document
+│   ├── Plan.md                        # Implementation plan (AI-generated)
+│   └── Updates.md                     # Progress updates during implementation
+└── BLOG.md                            # Standalone documents (optional)
 projects/                              # All projects
 └── Project A/                         # Example project
     ├── README.md                      # Project A overview
@@ -16,9 +19,9 @@ projects/                              # All projects
     │   ├── README.md                  # Repo-specific documentation
     │   └── .thoughts/
     │       └── TECH-1/                # Individual task
-    │           ├── TECH-1 PRD.md      # Product requirements document. Typically written by product and/or engineering, with possible AI assistance
-    │           ├── TECH-1 Plan.md     # Implementation plan. Typically written by AI agent.
-    │           └── TECH-1 Updates.md  # Updates made for each completed step of an implementation
+    │           ├── PRD.md             # Product requirements document
+    │           ├── Plan.md            # Implementation plan (AI-generated)
+    │           └── Updates.md         # Progress updates during implementation
     └── Project A - Repo 2/            # Git submodule
         ├── README.md                  # Repo-specific documentation
         └── .thoughts/
